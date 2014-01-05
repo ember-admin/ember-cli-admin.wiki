@@ -13,6 +13,7 @@ Admin.Navigation.map(function(){
 
 `navigate(title, options, function)`:
 
-@title - Отображаемое наименование меню
+@title - Отображаемое наименование меню;
+
 @options - {route - какой Ember Route использовать для меню, для root задается ''. По умолчанию это `title.underscore()`, divider - визуальный разделить, принимает значение `true|false`, по умолчанию `false`}
 Больше о визуальном разделителе : http://getbootstrap.com/components/#dropdowns
