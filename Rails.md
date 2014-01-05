@@ -1,1 +1,1 @@
-### For Ruby on Rails framework use gem `ember-admin`: https://github.com/ember-admin/ember-admin-gem
+For Ruby on Rails framework use gem `ember-admin`: https://github.com/ember-admin/ember-admin-gem
