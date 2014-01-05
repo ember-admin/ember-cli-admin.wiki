@@ -82,3 +82,7 @@ _excludeParams: function(hash){
 ```
 
 Для использование в форме, нужно использовать helper `bound-fileupload`
+
+Логика создание конкретого `asset` обявлена в `Admin.Mixins.Controllers.FileUploadMixin`
+можно изменить логику заменив метод `createAsset` в контролере.
+Подробнее: https://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/fileupload_mixin.coffee
