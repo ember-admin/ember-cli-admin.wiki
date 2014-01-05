@@ -59,3 +59,11 @@ App.UsersController = Admin.ApplicationController.extend({
                       {title: "Delete", confirm: "are you shure to delete this?", class: "btn btn-small btn-danger",
                       action: "destroy", iconClass: "glyphicon glyphicon-trash"}]
 ```
+Больше: https://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/base_actions_mixin.coffee
+###Batch Actions:
+Для групповых actions используется проперти `batchActions`.
+По умолчанию:
+```
+  batchActions: [{title: "delete", confirm: "Are you sure to delete this?", action: "destroy"}]
+```
+Больше: https://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/batch_actions_mixin.coffee
