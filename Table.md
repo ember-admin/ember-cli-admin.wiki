@@ -7,4 +7,4 @@
     return this.get('modelAttributes');
   }).property('modelAttributes.@each')
 ```
-`modelAttributes` - Все аттрибуты(`DS.attr`) модели кроме `hasMany` 
+`modelAttributes` - Все аттрибуты(`DS.attr`) модели кроме `hasMany`;
