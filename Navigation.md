@@ -1,6 +1,6 @@
 Для создании верхнего меню админки используется Admin.Navigation класс.
 Создадим для примера меню из таких групп:
-  Dashboard  System
+  Dashboard;  System
                - Users
                - Products
 
