@@ -15,3 +15,5 @@
 Подробнее: https://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/attributes_mixin.coffee#L3-L7
 
 Так же нужно определить `fileuploads` атрибуты: http://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/attributes_mixin.coffee#L13-L17
+
+В остальном используется для форм решение https://github.com/dockyard/ember-easyForm 
