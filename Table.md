@@ -8,3 +8,5 @@
   }).property('modelAttributes.@each')
 ```
 `modelAttributes` - Все аттрибуты(`DS.attr`) модели кроме `hasMany`;
+
+`belongsTo` модели которые обявлены как `fileuploads` отображаются через тег `<img>` где используется уменьшенное изображение `thumb_url`и при клике показывается большое изображение как `url` аттрибут `belongsTo` модели.
