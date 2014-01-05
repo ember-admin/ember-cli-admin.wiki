@@ -70,3 +70,15 @@ _excludeParams: function(hash){
   return hash;
 }
 ```
+
+Для обявление в модели параметров которые нужно использовать как `fileuploads`:
+```
+  App.User = DS.Model.extend({
+    .....
+    avatar: DS.belongsTo('avatar'),
+    fileuploads: ['avatar']
+    .....
+  })
+```
+
+Для использование в форме, нужно использовать helper `bound-fileupload`
