@@ -21,3 +21,33 @@ Admin.Base.Views.Table.TdView = Ember.View.extend({
   .......
 })
 ```
+
+###Actions:
+По умолчанию отображаются `edit`, `show`, `delete` actions.
+Можно добавить свои определив в контролере:
+```
+App.UsersController = Admin.ApplicationController.extend({
+  additionalActions: [
+    {
+      title: "clone", //То что будет показываться при наведении
+      "class": "btn btn-small btn-warning", // css класс
+      action: "clone", //название action контролера
+      iconClass: "glyphicon glyphicon-plus", //css иконка
+      confirm: "Are you sure clone this without relations???" //окно подтверджения, если удалить, подтверджения не будет.
+    }
+  ],
+  actions: {
+    clone: function(model) {//реализация этого action
+     //Для примера клонирование:
+     var json = model.serialize();
+     json.email = "clone_%@".fmt(json.email);
+     var newModel = this.store.createRecord('user', json);
+     vat _this = this;
+     newModel.save().then(function() {
+       _this.get('model.items').insertAt(0, newModel);
+       // _this.get('model.items') все модели в таблице
+    });
+   }
+  }
+});
+```
