@@ -17,3 +17,19 @@
 Так же нужно определить `fileuploads` атрибуты: http://github.com/ember-admin/ember-admin.js/blob/master/src/application/mixins/controllers/attributes_mixin.coffee#L13-L17
 
 В остальном используется для форм решение https://github.com/dockyard/ember-easyForm 
+
+По умолчанию используется такой конфиг:
+```
+
+Ember.EasyForm.Config.registerWrapper('twitter-bootstrap', {
+  formClass: 'form-horizontal',
+  fieldErrorClass: 'has-error',
+  errorClass: 'help-inline',
+  hintClass: 'help-block',
+  labelClass: 'control-label',
+  inputClass: 'form-group',
+  wrapControls: true,
+  controlsWrapperClass: 'controls'
+});
+
+```
