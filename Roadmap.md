@@ -4,3 +4,5 @@
 4. Autocomplete in search fields
 5. Manage `table columns`
 6. `Tree` view
+
+## Check issues for more work!
